@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Cristiano Texas — Data Engineering, Cloud Computing, Analytics e Enterprise Technology Solutions.">
+  <meta property="og:title" content="Cristiano Texas | Data & Cloud Engineering">
+  <meta property="og:description" content="Technology, Engineering & Innovation. Dados, cloud e soluções tecnológicas empresariais.">
+  <title>Cristiano Texas | Data & Cloud Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#07111f;--panel:#0c1b2d;--panel2:#10243a;--line:rgba(142,180,218,.16);--text:#f3f7fc;--muted:#9aadc2;--blue:#328cff;--cyan:#28d7e8;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Manrope,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .mono,.eyebrow,.nav-label,.project-kicker,.terminal-top,.status{font-family:"DM Mono",monospace}
+    .topline{height:3px;background:linear-gradient(90deg,var(--blue),var(--cyan),transparent)}
+    header{position:sticky;top:0;z-index:50;background:rgba(7,17,31,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:17px;font-weight:800;letter-spacing:.08em;white-space:nowrap}
+    .brand span{color:var(--cyan)}
+    .nav-links{display:flex;align-items:center;gap:28px}
+    .nav-links a{font-size:12px;color:var(--muted);font-weight:700;transition:.2s}
+    .nav-links a:hover{color:var(--cyan)}
+    .nav-cta{border:1px solid rgba(40,215,232,.45);padding:10px 15px;border-radius:6px;color:var(--cyan)!important}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:8px 11px;font-size:18px}
+    .hero{position:relative;padding:112px 0 104px;min-height:650px;display:flex;align-items:center;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:680px;height:680px;border-radius:50%;right:-180px;top:-210px;background:radial-gradient(circle,rgba(35,127,222,.18),transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:24px;height:1px;background:var(--cyan)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-.055em;margin:23px 0 22px;font-weight:800}
+    h1 span{display:block;color:var(--cyan)}
+    .hero-copy{max-width:630px;color:var(--muted);font-size:16px;line-height:1.9}
+    .hero-copy strong{color:var(--text);font-weight:700}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:6px;font-size:12px;font-weight:800;letter-spacing:.02em;transition:transform .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:linear-gradient(110deg,var(--blue),#176fd0);color:white;box-shadow:0 10px 30px rgba(50,140,255,.18)}
+    .btn-secondary{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.02)}
+    .btn-secondary:hover{border-color:var(--cyan)}
+    .hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:42px;padding-top:22px;border-top:1px solid var(--line)}
+    .meta-item{font-family:"DM Mono",monospace;font-size:10px;color:var(--muted);letter-spacing:.04em}
+    .meta-item b{display:block;color:var(--text);font-family:Manrope,sans-serif;font-size:12px;margin-bottom:3px}
+    .visual{position:relative;min-width:0}
+    .terminal{background:linear-gradient(145deg,rgba(16,36,58,.96),rgba(8,23,39,.96));border:1px solid rgba(87,157,218,.28);border-radius:12px;overflow:hidden;box-shadow:0 28px 90px rgba(0,0,0,.28);transform:perspective(1100px) rotateY(-5deg) rotateX(2deg)}
+    .terminal-top{height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 17px;border-bottom:1px solid var(--line);font-size:10px;color:var(--muted)}
+    .dots{display:flex;gap:6px}.dots i{width:7px;height:7px;border-radius:50%;background:#49647d}.dots i:first-child{background:#e58b75}.dots i:nth-child(2){background:#e7c46b}.dots i:nth-child(3){background:#49c99b}
+    .terminal-body{padding:23px}
+    .code-line{display:flex;gap:14px;font-family:"DM Mono",monospace;font-size:11px;line-height:2.2;color:#b9c9d9;white-space:nowrap}
+    .ln{color:#536b82;min-width:15px;text-align:right}
+    .code-blue{color:#79b7ff}.code-cyan{color:#52dce8}.code-green{color:#91d7ae}.code-muted{color:#7890a8}
+    .pipeline{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:center;gap:4px;margin-top:25px;padding-top:20px;border-top:1px solid var(--line)}
+    .pipe-node{padding:13px 7px;text-align:center;border:1px solid rgba(40,215,232,.23);background:rgba(40,215,232,.045);border-radius:7px}
+    .pipe-node b{display:block;font-size:10px;color:var(--text)}
+    .pipe-node small{font-family:"DM Mono",monospace;font-size:8px;color:var(--muted)}
+    .pipe-arrow{text-align:center;color:var(--cyan);font-size:17px}
+    .terminal-foot{display:flex;justify-content:space-between;gap:12px;margin-top:18px;color:var(--muted);font-family:"DM Mono",monospace;font-size:9px}
+    .status{color:#79d7a5}.status:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#58d68d;margin-right:7px}
+    .scroll-note{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font:9px "DM Mono",monospace;color:#6d849c;letter-spacing:.16em}
+    section{padding:92px 0}
+    .section-head{max-width:700px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.2;letter-spacing:-.04em;margin:13px 0}
+    .section-head h2 span{color:var(--cyan)}
+    .section-head p{color:var(--muted);font-size:14px;line-height:1.9}
+    .about-section{background:#091827;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+    .about-text p{color:var(--muted);font-size:14px;margin-bottom:17px}
+    .about-text strong{color:var(--text)}
+    .principles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .principle{padding:18px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:8px}
+    .principle .num{font:10px "DM Mono",monospace;color:var(--cyan)}
+    .principle h3{font-size:13px;margin:8px 0 4px}
+    .principle p{font-size:11px;color:var(--muted);line-height:1.7}
+    .expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .expertise{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:9px;min-height:205px;transition:.25s}
+    .expertise:hover{border-color:rgba(40,215,232,.55);transform:translateY(-4px)}
+    .icon{width:36px;height:36px;border-radius:8px;display:grid;place-items:center;background:rgba(40,215,232,.09);color:var(--cyan);font-size:17px;margin-bottom:18px}
+    .expertise h3{font-size:15px;margin-bottom:9px}
+    .expertise p{font-size:12px;color:var(--muted);line-height:1.8}
+    .expertise .sub{display:block;font:9px "DM Mono",monospace;color:#6e8aa5;margin-top:14px;letter-spacing:.08em;text-transform:uppercase}
+    .stack-section{background:#091827;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .stack{display:flex;flex-wrap:wrap;gap:10px}
+    .stack span{padding:9px 14px;border:1px solid var(--line);border-radius:5px;background:rgba(255,255,255,.025);font:10px "DM Mono",monospace;color:#c3d2e2}
+    .stack-note{font-size:11px;color:var(--muted);margin-top:18px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .project{display:flex;flex-direction:column;min-height:255px;padding:24px;border-radius:9px;background:linear-gradient(155deg,#10243a,#0a1929);border:1px solid var(--line)}
+    .project-kicker{font-size:9px;color:var(--cyan);letter-spacing:.12em}
+    .project h3{font-size:17px;margin:16px 0 9px}
+    .project p{font-size:12px;color:var(--muted);line-height:1.8}
+    .project .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:20px}
+    .project .tags span{font:8px "DM Mono",monospace;color:#8fa8c0;border:1px solid var(--line);padding:5px 7px;border-radius:4px}
+    .project-status{font:9px "DM Mono",monospace;color:#e5c77b;margin-top:15px}
+    .approach{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:steps}
+    .step{position:relative;padding:20px;border-top:1px solid rgba(40,215,232,.45);background:rgba(255,255,255,.02)}
+    .step:before{counter-increment:steps;content:"0" counter(steps);font:11px "DM Mono",monospace;color:var(--cyan)}
+    .step h3{font-size:13px;margin:12px 0 6px}
+    .step p{font-size:11px;color:var(--muted);line-height:1.7}
+    .contact-section{background:linear-gradient(130deg,#0b1d31,#0a1727);border-top:1px solid var(--line);text-align:center}
+    .contact-section .section-head{margin:0 auto 25px}
+    .contact-section .section-head p{max-width:560px;margin:auto}
+    .contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .social-row{display:flex;justify-content:center;gap:22px;margin-top:27px}
+    .social-row a{font-size:11px;color:var(--muted);border-bottom:1px solid transparent;padding-bottom:3px}
+    .social-row a:hover{color:var(--cyan);border-color:var(--cyan)}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:#71869c;font-size:10px}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:40;width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:#20c878;color:#061b12;font-size:23px;box-shadow:0 8px 28px rgba(32,200,120,.25);transition:.2s}
+    .whatsapp-float:hover{transform:translateY(-4px) scale(1.04)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:45px}.visual{max-width:650px}.terminal{transform:none}.about-grid{grid-template-columns:1fr;gap:30px}.expertise-grid{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr 1fr}.approach{grid-template-columns:1fr 1fr}.hero{padding:85px 0}}
+    @media(max-width:650px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:68px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 24px 24px;background:#091827;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav-links a{font-size:13px}.hero{padding:72px 0 90px;min-height:auto}h1{font-size:clamp(39px,12vw,58px)}.hero-copy{font-size:14px}.hero-meta{gap:15px}.meta-item{font-size:9px}.terminal-body{padding:15px;overflow:hidden}.code-line{font-size:9px}.pipeline{grid-template-columns:1fr 16px 1fr 16px 1fr}.pipe-node{padding:10px 3px}.pipe-node b{font-size:8px}.pipe-node small{font-size:7px}section{padding:70px 0}.expertise-grid,.projects{grid-template-columns:1fr}.expertise{min-height:auto}.principles{gap:9px}.principle{padding:14px}.approach{grid-template-columns:1fr 1fr}.scroll-note{display:none}.footer-inner{flex-direction:column}.whatsapp-float{right:16px;bottom:16px;width:49px;height:49px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">CRISTIANO<span>TEXAS.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">PERFIL</a>
+        <a href="#especialidades">ESPECIALIDADES</a>
+        <a href="#tecnologias">TECNOLOGIAS</a>
+        <a href="#projetos">PROJECTOS</a>
+        <a class="nav-cta" href="#contacto">CONTACTAR ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Technology · Engineering · Innovation</div>
+          <h1>Data. Cloud.<span>Intelligent Solutions.</span></h1>
+          <p class="hero-copy">Sou <strong>Cristiano Texas</strong>, profissional em desenvolvimento na área de tecnologia, com foco em <strong>Data Engineering, Cloud Computing e Analytics</strong>. O meu objectivo é transformar dados e tecnologia em soluções fiáveis, escaláveis e úteis para as organizações.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projetos">EXPLORAR PROJECTOS <span>↗</span></a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/cristianotexas" target="_blank" rel="noopener">PERFIL LINKEDIN ↗</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item"><b>DATA ENGINEERING</b>Data pipelines & platforms</div>
+            <div class="meta-item"><b>CLOUD COMPUTING</b>Infrastructure & services</div>
+            <div class="meta-item"><b>BUSINESS INTELLIGENCE</b>Analytics & decisions</div>
+          </div>
+        </div>
+        <div class="visual" aria-label="Ilustração de uma arquitectura de dados">
+          <div class="terminal">
+            <div class="terminal-top"><span>CT / DATA PLATFORM</span><span class="dots"><i></i><i></i><i></i></span></div>
+            <div class="terminal-body">
+              <div class="code-line"><span class="ln">01</span><span><span class="code-blue">pipeline</span> = <span class="code-cyan">DataPipeline</span>()</span></div>
+              <div class="code-line"><span class="ln">02</span><span>pipeline.<span class="code-green">ingest</span>(<span class="code-muted">"business_data"</span>)</span></div>
+              <div class="code-line"><span class="ln">03</span><span>pipeline.<span class="code-green">transform</span>(<span class="code-muted">"clean & model"</span>)</span></div>
+              <div class="code-line"><span class="ln">04</span><span>pipeline.<span class="code-green">deploy</span>(<span class="code-muted">"cloud"</span>)</span></div>
+              <div class="code-line"><span class="ln">05</span><span><span class="code-blue">output</span> = <span class="code-cyan">insights</span> + <span class="code-cyan">value</span></span></div>
+              <div class="pipeline">
+                <div class="pipe-node"><b>INGEST</b><small>DATA SOURCES</small></div><div class="pipe-arrow">›</div>
+                <div class="pipe-node"><b>PROCESS</b><small>TRANSFORM</small></div><div class="pipe-arrow">›</div>
+                <div class="pipe-node"><b>DELIVER</b><small>INSIGHTS</small></div>
+              </div>
+              <div class="terminal-foot"><span>DATA FLOW / 001</span><span class="status">ARCHITECTURE CONCEPT</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="wrap about-grid">
+        <div class="section-head">
+          <div class="eyebrow">Professional profile</div>
+          <h2>Engenharia com foco em <span>resultados.</span></h2>
+          <p>Technology, Engineering & Innovation</p>
+        </div>
+        <div class="about-text">
+          <p>O meu percurso está orientado para a <strong>Engenharia de Dados e Cloud Computing</strong>, com uma visão abrangente de soluções tecnológicas empresariais.</p>
+          <p>Interessa-me conceber sistemas que recolhem, organizam e disponibilizam dados com qualidade; infraestruturas cloud preparadas para crescer; e ferramentas analíticas que ajudam as empresas a tomar melhores decisões.</p>
+          <p>Valorizo a aprendizagem contínua, a documentação técnica e a resolução de problemas reais. Cada projecto é uma oportunidade para transformar conhecimento em experiência prática e demonstrável.</p>
+          <div class="principles">
+            <div class="principle"><span class="num">01 / METHOD</span><h3>Pensamento analítico</h3><p>Compreender o problema antes de construir a solução.</p></div>
+            <div class="principle"><span class="num">02 / QUALITY</span><h3>Engenharia responsável</h3><p>Estruturas claras, seguras e sustentáveis.</p></div>
+            <div class="principle"><span class="num">03 / VALUE</span><h3>Impacto empresarial</h3><p>Tecnologia ligada a resultados mensuráveis.</p></div>
+            <div class="principle"><span class="num">04 / GROWTH</span><h3>Evolução contínua</h3><p>Aprender, testar, documentar e melhorar.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="especialidades">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Core domains</div>
+          <h2>Áreas de <span>especialização.</span></h2>
+          <p>Domínios que orientam o meu desenvolvimento técnico e os projectos que construo.</p>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise"><div class="icon">⌁</div><h3>Data Engineering</h3><p>Desenho de pipelines, ingestão, transformação, modelação e preparação de dados para consumo analítico.</p><span class="sub">Pipelines · ETL / ELT · Data Quality</span></article>
+          <article class="expertise"><div class="icon">☁</div><h3>Cloud Computing</h3><p>Fundamentos de arquitectura cloud, serviços de computação, armazenamento, redes, segurança e escalabilidade.</p><span class="sub">Cloud · Infrastructure · Security</span></article>
+          <article class="expertise"><div class="icon">▥</div><h3>Analytics Engineering</h3><p>Transformação de dados em modelos consistentes, documentados e preparados para análise de negócio.</p><span class="sub">Data Modelling · SQL · Metrics</span></article>
+          <article class="expertise"><div class="icon">◫</div><h3>Business Intelligence</h3><p>Indicadores, dashboards e relatórios que tornam o desempenho operacional mais claro e accionável.</p><span class="sub">Power BI · Reporting · KPI</span></article>
+          <article class="expertise"><div class="icon">✳</div><h3>AI & Automation</h3><p>Exploração de inteligência artificial e automação para simplificar tarefas e apoiar processos empresariais.</p><span class="sub">AI · Python · Automation</span></article>
+          <article class="expertise"><div class="icon">⌘</div><h3>Enterprise Solutions</h3><p>Integração de sistemas, melhoria de processos e soluções tecnológicas alinhadas com necessidades reais.</p><span class="sub">Systems · Integration · Innovation</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack-section" id="tecnologias">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Technical toolkit</div>
+          <h2>Tecnologias em <span>foco.</span></h2>
+          <p>Ferramentas e plataformas que fazem parte do meu percurso de aprendizagem e desenvolvimento de projectos.</p>
+        </div>
+        <div class="stack">
+          <span>SQL</span><span>Python</span><span>Microsoft Excel</span><span>Power BI</span><span>Microsoft Azure</span><span>AWS</span><span>Google Cloud</span><span>Git</span><span>GitHub</span><span>ETL / ELT</span><span>Data Warehousing</span><span>APIs</span><span>Linux</span><span>Automation</span>
+        </div>
+        <p class="stack-note">As tecnologias são apresentadas como áreas de estudo e aplicação prática, não como certificações ou níveis de domínio não comprovados.</p>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Selected work</div>
+          <h2>Projectos orientados a <span>problemas reais.</span></h2>
+          <p>O portefólio irá documentar o problema, a arquitectura, as ferramentas utilizadas, a implementação e os resultados de cada solução.</p>
+        </div>
+        <div class="projects">
+          <article class="project"><span class="project-kicker">PROJECT 01 / DATA</span><h3>Business Data Intelligence</h3><p>Modelo de análise para uma empresa de pequena dimensão: organização de dados operacionais, indicadores de desempenho e dashboard de gestão.</p><div class="tags"><span>EXCEL</span><span>POWER BI</span><span>DATA ANALYSIS</span></div><div class="project-status">CASE STUDY · EM DESENVOLVIMENTO</div></article>
+          <article class="project"><span class="project-kicker">PROJECT 02 / CLOUD</span><h3>Cloud Data Platform</h3><p>Estudo de uma arquitectura cloud para receber, armazenar e processar dados, com atenção à segurança, disponibilidade e controlo de custos.</p><div class="tags"><span>CLOUD</span><span>STORAGE</span><span>DATA PIPELINE</span></div><div class="project-status">LAB · PLANEADO</div></article>
+          <article class="project"><span class="project-kicker">PROJECT 03 / ENGINEERING</span><h3>Automated Data Pipeline</h3><p>Construção de um fluxo ETL para recolher dados, validar qualidade, transformar registos e disponibilizar informação pronta para análise.</p><div class="tags"><span>PYTHON</span><span>SQL</span><span>ETL</span></div><div class="project-status">LAB · PLANEADO</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Engineering approach</div>
+          <h2>Da necessidade à <span>solução.</span></h2>
+          <p>Uma abordagem estruturada para desenvolver projectos com propósito e qualidade técnica.</p>
+        </div>
+        <div class="approach">
+          <div class="step"><h3>Diagnosticar</h3><p>Identificar o problema, os utilizadores, os dados e os requisitos.</p></div>
+          <div class="step"><h3>Projectar</h3><p>Definir arquitectura, ferramentas, fluxo de trabalho e critérios de qualidade.</p></div>
+          <div class="step"><h3>Construir</h3><p>Implementar, testar, validar e documentar a solução.</p></div>
+          <div class="step"><h3>Demonstrar valor</h3><p>Apresentar resultados, limitações e oportunidades de melhoria.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Let's connect</div>
+          <h2>Vamos construir o <span>próximo passo.</span></h2>
+          <p>Aberto a networking profissional, colaboração em projectos, oportunidades de aprendizagem e desafios na área de dados e cloud.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://wa.me/244925134441" target="_blank" rel="noopener">CONTACTAR VIA WHATSAPP ↗</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/cristianotexas" target="_blank" rel="noopener">CONECTAR NO LINKEDIN ↗</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/cristianoengenheiro" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/cristianotexas" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://wa.me/244925134441" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner"><span>© 2026 CRISTIANO TEXAS — TECHNOLOGY, ENGINEERING & INNOVATION.</span><span>Built with purpose. Designed for progress.</span></div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/244925134441" target="_blank" rel="noopener" aria-label="Contactar Cristiano Texas pelo WhatsApp">◉</a>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰';});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+  </script>
+</body>
+</html>
