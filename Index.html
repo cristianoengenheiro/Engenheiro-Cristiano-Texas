@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio profissional de Cristiano Texas — Technology, Engineering & Innovation.">
+  <title>Cristiano Texas | Technology & Engineering</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #07111f;
+      --surface: #0d1b2d;
+      --blue: #168cff;
+      --cyan: #00d5ff;
+      --white: #f4f8ff;
+      --muted: #a5b4c7;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(7,17,31,.94);
+      border-bottom: 1px solid #1c3550;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--cyan);
+    }
+
+    .hero {
+      min-height: 570px;
+      padding: 110px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 85% 35%, #103b65 0, transparent 35%),
+        linear-gradient(120deg, #07111f, #0b1c30);
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .tag {
+      color: var(--cyan);
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.12;
+      margin: 22px 0;
+    }
+
+    h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      padding: 12px 23px;
+      border-radius: 5px;
+      font-weight: bold;
+      border: 1px solid var(--blue);
+      transition: .3s;
+    }
+
+    .btn.primary {
+      background: var(--blue);
+    }
+
+    .btn:hover {
+      background: var(--cyan);
+      color: #06101d;
+      border-color: var(--cyan);
+    }
+
+    section {
+      padding: 85px 8%;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-title span {
+      color: var(--cyan);
+    }
+
+    .intro {
+      color: var(--muted);
+      max-width: 750px;
+      margin-bottom: 35px;
+    }
+
+    .about {
+      background: #091727;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      padding: 25px;
+      border: 1px solid #1b3855;
+      border-radius: 9px;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+    }
+
+    .card h3 {
+      color: var(--cyan);
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project {
+      min-height: 190px;
+    }
+
+    .project small {
+      color: var(--cyan);
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #091727;
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin: 12px auto 25px;
+    }
+
+    footer {
+      padding: 25px 8%;
+      text-align: center;
+      border-top: 1px solid #1c3550;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 80px 7%;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="#" class="logo">CRISTIANO<span>TEXAS.</span></a>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="tag">Technology • Engineering • Innovation</div>
+
+        <h1>
+          Building the<br>
+          <span>Technology of Tomorrow.</span>
+        </h1>
+
+        <p>
+          Sou Cristiano Texas. Estou a desenvolver competências
+          em engenharia tecnológica, dados, computação em nuvem
+          e inteligência artificial para criar soluções que
+          respondam aos desafios das organizações.
+        </p>
+
+        <div class="buttons">
+          <a href="#projetos" class="btn primary">Explorar projetos</a>
+          <a href="#sobre" class="btn">Conhecer o meu percurso</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <h2 class="section-title">Sobre <span>mim</span></h2>
+
+      <p class="intro">
+        A minha visão é contribuir para a transformação digital
+        através da tecnologia, engenharia e inovação.
+        O meu percurso está orientado para a Engenharia de
+        Soluções Tecnológicas Empresariais, combinando
+        conhecimento técnico, pensamento analítico e resolução
+        de problemas reais.
+      </p>
+
+      <p class="intro">
+        Acredito que a tecnologia deve ir além do código:
+        deve resolver problemas, otimizar processos,
+        transformar dados em conhecimento e criar valor.
+      </p>
+    </section>
+
+    <section id="areas">
+      <h2 class="section-title">Áreas de <span>desenvolvimento</span></h2>
+
+      <p class="intro">
+        Os domínios tecnológicos que fazem parte da minha
+        direção profissional.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Data Engineering</h3>
+          <p>Construção de estruturas e processos para recolher,
+          transformar e organizar dados.</p>
+        </article>
+
+        <article class="card">
+          <h3>Data Analytics & BI</h3>
+          <p>Análise de dados, indicadores, dashboards e apoio
+          à tomada de decisões.</p>
+        </article>
+
+        <article class="card">
+          <h3>Cloud Engineering</h3>
+          <p>Infraestruturas em nuvem, arquitetura e estratégias
+          de modernização tecnológica.</p>
+        </article>
+
+        <article class="card">
+          <h3>Artificial Intelligence</h3>
+          <p>Exploração de inteligência artificial e soluções
+          inteligentes aplicadas a problemas reais.</p>
+        </article>
+
+        <article class="card">
+          <h3>Systems Integration</h3>
+          <p>Integração de sistemas, serviços e plataformas
+          empresariais.</p>
+        </article>
+
+        <article class="card">
+          <h3>Enterprise Solutions</h3>
+          <p>Desenvolvimento de soluções tecnológicas orientadas
+          às necessidades das organizações.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="projetos">
+      <h2 class="section-title">Projetos em <span>destaque</span></h2>
+
+      <p class="intro">
+        Um espaço dedicado aos projetos práticos, experiências
+        técnicas e soluções que irei desenvolver ao longo
+        da minha evolução profissional.
+      </p>
+
+      <div class="grid">
+        <article class="card project">
+          <small>PROJECT 01 · EM DESENVOLVIMENTO</small>
+          <h3>Data Analytics</h3>
+          <p>Projeto de análise e visualização de dados empresariais.</p>
+        </article>
+
+        <article class="card project">
+          <small>PROJECT 02 · PLANEADO</small>
+          <h3>Cloud Solutions</h3>
+          <p>Projeto de arquitetura e implementação de serviços cloud.</p>
+        </article>
+
+        <article class="card project">
+          <small>PROJECT 03 · PLANEADO</small>
+          <h3>Enterprise Integration</h3>
+          <p>Projeto de integração e automatização de processos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2 class="section-title">Vamos <span>conectar?</span></h2>
+
+      <p>
+        Estou aberto a oportunidades de aprendizagem,
+        colaboração, estágios e desafios profissionais
+        na área da tecnologia.
+      </p>
+
+      <div class="buttons" style="justify-content:center">
+        <a class="btn primary"
+           href="https://www.linkedin.com/in/cristianotexas"
+           target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+        <a class="btn" href="mailto:">
+          Email
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Cristiano Texas — Technology, Engineering & Innovation.
+    <br>Designed with purpose. Built for the future.
+  </footer>
+
+</body>
+</html>
