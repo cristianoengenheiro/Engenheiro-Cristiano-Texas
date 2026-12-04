@@ -392,3 +392,27 @@ Technology · Engineering · Innovation
 LinkedIn: https://linkedin.com/in/cristianotexas
 
 Portefólio: https://cristianoengenheiro.github.io/Engenheiro-Cristiano-Texas/
+
+
+---
+
+## Acesso rápido ao projecto
+
+- [Descarregar o ficheiro Excel](./Academic_Performance_Analytics_System.xlsx)
+- [Ver a página do projecto no portefólio](../../academic-performance-analytics.html)
+- [Consultar a pasta do projecto no GitHub](https://github.com/cristianoengenheiro/Engenheiro-Cristiano-Texas/tree/main/projects/academic-performance-analytics)
+
+## Galeria de capturas
+
+![Captura do sistema académico — 1](./1.png)
+
+![Captura do sistema académico — 2](./3.png)
+
+![Captura do sistema académico — 3](./4.png)
+
+![Captura do sistema académico — 4](./5.png)
+
+![Captura do sistema académico — 5](./6.png)
+
+![Captura complementar do sistema académico](./Captura%20de%20ecr%C3%A3%202026-12-04%20140137.png)
+
